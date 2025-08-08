@@ -1,0 +1,28 @@
+# Python venv
+.venv/
+
+# Bytecode
+__pycache__/
+*.py[cod]
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# AWS / build artifacts
+.aws-sam/
+.sam-cache/
+*.zip
+
+# VSCode
+.vscode/
+
+# Tests / coverage
+.coverage
+htmlcov/
+coverage.xml
+
+# Mac / OS
+.DS_Store
+index.mjs
